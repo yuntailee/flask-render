@@ -1,0 +1,1 @@
+# NEXT: W2 建立 MariaDB 資料庫與 devices 資料表，把記憶體 list 換成原生參數化 SQL
